@@ -31,24 +31,24 @@
 		<dc:title id="title">The Iron Heel</dc:title>
 		<meta property="file-as" refines="#title">Iron Heel, The</meta>
 		<dc:subject id="subject-1">Science fiction</dc:subject>
-		<dc:subject id="subject-2">Political fiction</dc:subject>
-		<dc:subject id="subject-3">Dystopias--Fiction</dc:subject>
-		<dc:subject id="subject-4">Oligarchy--Fiction</dc:subject>
-		<dc:subject id="subject-5">Socialism--Fiction</dc:subject>
-		<dc:subject id="subject-6">Revolutionaries--Fiction</dc:subject>
-		<dc:subject id="subject-7">Revolutions--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85118629</meta>
+		<dc:subject id="subject-2">Political fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh85104355</meta>
+		<dc:subject id="subject-3">Dystopias--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">Unknown</meta>
+		<dc:subject id="subject-4">Oligarchy--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">Unknown</meta>
+		<dc:subject id="subject-5">Socialism--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh2010113862</meta>
+		<dc:subject id="subject-6">Revolutionaries--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">sh2008110331</meta>
+		<dc:subject id="subject-7">Revolutions--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-7">LCSH</meta>
 		<meta property="term" refines="#subject-7">sh2008110773</meta>
 		<meta property="schema:genre">Fiction</meta>
